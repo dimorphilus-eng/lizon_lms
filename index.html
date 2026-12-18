@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новогодний биосинтез белка — тренировочный комплект, линия 27</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>Новогодний биосинтез белка</h1>
+    <p>Интерактивная анимация и тренировочные задачи линии 27 ЕГЭ по биологии.</p>
+    <div class="badges">
+      <span class="badge">Составитель: Фофанова Е.Г.</span>
+      <span class="badge">Тренировочный материал, не является официальным вариантом ФИПИ</span>
+      <span class="badge">Модельные учебные последовательности</span>
+    </div>
+  </header>
+  <nav class="tabs" aria-label="Разделы">
+    <button type="button" data-tab="anim" aria-selected="true">Анимация</button>
+    <button type="button" data-tab="tasks" aria-selected="false">Задачи №27</button>
+    <button type="button" data-tab="about" aria-selected="false">О комплекте</button>
+  </nav>
+
+  <section id="anim" class="panel active">
+    <div class="layout">
+      <div>
+        <div class="card">
+          <div class="row">
+            <label for="seq">Последовательность <select id="seq"></select></label>
+            <span id="seqnote" class="small grow"></span>
+          </div>
+          <p id="stageLabel" class="small">ДНК</p>
+          <div id="stage"></div>
+          <div class="progress">
+            <input id="scrub" type="range" min="0" max="1" value="0" aria-label="Полоса прогресса">
+          </div>
+          <div class="row">
+            <button type="button" id="play" aria-pressed="false">Воспроизвести</button>
+            <button type="button" id="prev">Шаг назад</button>
+            <button type="button" id="next">Шаг вперёд</button>
+            <button type="button" id="reset">Сначала</button>
+            <label for="speed">Скорость
+              <select id="speed">
+                <option value="0">медленно</option>
+                <option value="1" selected>обычно</option>
+                <option value="2">быстро</option>
+                <option value="3">очень быстро</option>
+              </select>
+            </label>
+          </div>
+          <p id="cap" class="caption"></p>
+          <div class="row">
+            <label class="chk"><input type="checkbox" id="aa3" checked> 3 буквы (ФИПИ). Снимите флажок — 1 буква, если расшифровка уже открыта</label>
+            <label class="chk"><input type="checkbox" id="ends" checked> Показать концы 5ʹ/3ʹ</label>
+            <label class="chk"><input type="checkbox" id="study" checked> Учебный режим (концы скрыть нельзя)</label>
+          </div>
+          <p class="small">Клавиатура: пробел — воспроизведение, стрелки — шаг, Home — сначала.</p>
+          <div id="chain" class="reveal-box"></div>
+          <button type="button" id="decode" class="primary" disabled>Расшифровать</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="row">
+          <label for="tablemode">Таблица
+            <select id="tablemode">
+              <option value="fipi">ФИПИ</option>
+              <option value="decoder">декодер</option>
+            </select>
+          </label>
+          <label class="chk"><input type="checkbox" id="freestudy"> Свободное изучение</label>
+        </div>
+        <p id="tablehint" class="small">Режим экзамена: таблица как в КИМ, без однобуквенных обозначений. Наведите на кодон или нажмите его.</p>
+        <div id="codebox"></div>
+        <p class="small">Цвета нуклеотидов: <b style="color:#e23b3b">А</b> <b style="color:#3d7cf0">Т/У</b> <b style="color:#e3b341">Г</b> <b style="color:#2f9e62">Ц</b>. Буква написана в каждой клетке, поэтому цепь читается и в чёрно-белой печати.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tasks" class="panel">
+    <div class="card">
+      <p class="small">Режим ученика. Эталоны получены решателем, а не написаны вручную. Печать: <a href="tasks/tasks_student.html">вариант для учащихся</a> · <a href="tasks/tasks_teacher.html">вариант для учителя</a> (через печать браузера — PDF).</p>
+      <div id="taskbar" class="task-list" role="tablist" aria-label="Номера задач"></div>
+      <div id="taskhost"></div>
+    </div>
+  </section>
+
+  <section id="about" class="panel">
+    <div class="card">
+      <h2>Как устроен комплект</h2>
+      <p>Составитель: Фофанова Е.Г. Тренировочный материал, не является официальным вариантом ФИПИ.</p>
+      <p>Все последовательности — модельные учебные, составлены для этой работы. Это не последовательности реальных генов или вирусов, и они не взяты из демоверсий ФИПИ.</p>
+      <p>Линия 27 — задание части 2 с развёрнутым ответом, максимум 3 балла. В условии — зачин про направление синтеза, таблица «Генетический код (иРНК от 5ʹ к 3ʹ концу)» и требование указывать концы цепей. Цепь без концов или с перепутанными концами в тренажёре не засчитывается. Антикодоны, как в образце ФИПИ, можно писать через запятую в направлении 5ʹ→3ʹ.</p>
+      <p>Однобуквенные обозначения аминокислот в таблице появляются после расшифровки полипептида или в режиме свободного изучения. Поздравление в задаче открывается только при полном балле или после показа решения.</p>
+      <p>Обозначение триптофана — Трп. Вариант «Три» встречается в части учебных материалов; в комплекте он не используется.</p>
+      <p>Буквы B, J, O, U, X, Z не обозначают стандартных аминокислот, поэтому не всякое слово можно зашифровать генетическим кодом.</p>
+      <p>Запуск без интернета: откройте <code>index.html</code> в Chrome, Firefox или Edge. Проверка последовательностей: <code>python3 solver/verify_sequences.py</code> и <code>python3 solver/build.py</code>.</p>
+    </div>
+  </section>
+  <footer class="site">Составитель: Фофанова Е.Г. · Тренировочный материал, не является официальным вариантом ФИПИ</footer>
+</div>
+<script src="data/data.js"></script>
+<script src="js/solver.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

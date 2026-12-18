@@ -1,0 +1,1308 @@
+{
+ "models": [
+  {
+   "name": "Модель 1. MERRY CHRISTMAS — полная открытая рамка считывания",
+   "mrna": "UCACCGAUGGAGAGGAGAUACUGCCACAGGAUCUCUACGAUGGCCAGUUAAGUCGGA",
+   "five_utr": "UCACCG",
+   "coding": "AUGGAGAGGAGAUACUGCCACAGGAUCUCUACGAUGGCCAGU",
+   "stop": "UAA",
+   "three_utr": "GUCGGA",
+   "peptide": "MERRYCHRISTMAS",
+   "aug_positions_0based": [
+    6,
+    39
+   ],
+   "orf_scan": [
+    [
+     6,
+     48,
+     "MERRYCHRISTMAS"
+    ],
+    [
+     39,
+     48,
+     "MAS"
+    ]
+   ],
+   "internal_met_note": "Внутри MERRYCHRISTMAS есть второй Мет (начало слова CHRISTMAS), он кодируется АУГ; это внутренний кодон, а не второй старт.",
+   "sense_5to3": "TCACCGATGGAGAGGAGATACTGCCACAGGATCTCTACGATGGCCAGTTAAGTCGGA",
+   "template_3to5": "AGTGGCTACCTCTCCTCTATGACGGTGTCCTAGAGATGCTACCGGTCAATTCAGCCT",
+   "template_5to3": "TCCGACTTAACTGGCCATCGTAGAGATCCTGTGGCAGTATCTCCTCTCCATCGGTGA",
+   "codons": [
+    "AUG",
+    "GAG",
+    "AGG",
+    "AGA",
+    "UAC",
+    "UGC",
+    "CAC",
+    "AGG",
+    "AUC",
+    "UCU",
+    "ACG",
+    "AUG",
+    "GCC",
+    "AGU"
+   ],
+   "anticodons_5to3": [
+    "CAU",
+    "CUC",
+    "CCU",
+    "UCU",
+    "GUA",
+    "GCA",
+    "GUG",
+    "CCU",
+    "GAU",
+    "AGA",
+    "CGU",
+    "CAU",
+    "GGC",
+    "ACU"
+   ]
+  },
+  {
+   "mrna": "CACGCCCCGCCUUACAACGAGUGGUACGAGGCAAGA",
+   "peptide": "HAPPYNEWYEAR",
+   "sense_5to3": "CACGCCCCGCCTTACAACGAGTGGTACGAGGCAAGA",
+   "template_3to5": "GTGCGGGGCGGAATGTTGCTCACCATGCTCCGTTCT",
+   "template_5to3": "TCTTGCCTCGTACCACTCGTTGTAAGGCGGGGCGTG",
+   "codons": [
+    "CAC",
+    "GCC",
+    "CCG",
+    "CCU",
+    "UAC",
+    "AAC",
+    "GAG",
+    "UGG",
+    "UAC",
+    "GAG",
+    "GCA",
+    "AGA"
+   ],
+   "anticodons_5to3": [
+    "GUG",
+    "GGC",
+    "CGG",
+    "AGG",
+    "GUA",
+    "GUU",
+    "CUC",
+    "CCA",
+    "GUA",
+    "CUC",
+    "UGC",
+    "UCU"
+   ],
+   "name": "Модель 2. HAPPY NEW YEAR — фрагмент полипептида"
+  },
+  {
+   "mrna": "UGUCACCGAAUUUCAACGAUGGCCUCA",
+   "peptide": "CHRISTMAS",
+   "sense_5to3": "TGTCACCGAATTTCAACGATGGCCTCA",
+   "template_3to5": "ACAGTGGCTTAAAGTTGCTACCGGAGT",
+   "template_5to3": "TGAGGCCATCGTTGAAATTCGGTGACA",
+   "codons": [
+    "UGU",
+    "CAC",
+    "CGA",
+    "AUU",
+    "UCA",
+    "ACG",
+    "AUG",
+    "GCC",
+    "UCA"
+   ],
+   "anticodons_5to3": [
+    "ACA",
+    "GUG",
+    "UCG",
+    "AAU",
+    "UGA",
+    "CGU",
+    "CAU",
+    "GGC",
+    "UGA"
+   ],
+   "name": "Модель 3. CHRISTMAS — вирусная (+)РНК, обратная транскрипция и точечная мутация",
+   "plus_rna": "UGUCACCGAAUUUCAACGAUGGCCUCA",
+   "minus_dna_3to5": "ACAGTGGCTTAAAGTTGCTACCGGAGT",
+   "plus_dna_5to3": "TGTCACCGAATTTCAACGATGGCCTCA",
+   "mut_rna": "UGUCAACGAAUUUCAACGAUGGCCUCA",
+   "mut_peptide": "CQRISTMAS",
+   "mut_codon_index_1based": 2,
+   "mut_sense_5to3": "TGTCAACGAATTTCAACGATGGCCTCA",
+   "mut_template_3to5": "ACAGTTGCTTAAAGTTGCTACCGGAGT",
+   "mut_codons": [
+    "UGU",
+    "CAA",
+    "CGA",
+    "AUU",
+    "UCA",
+    "ACG",
+    "AUG",
+    "GCC",
+    "UCA"
+   ],
+   "mut_anticodons_5to3": [
+    "ACA",
+    "UUG",
+    "UCG",
+    "AAU",
+    "UGA",
+    "CGU",
+    "CAU",
+    "GGC",
+    "UGA"
+   ],
+   "normal_aa": "Гис",
+   "mut_aa": "Глн"
+  }
+ ],
+ "bonus": {
+  "WINTER": {
+   "mrna": "UGGAUCAAUACCGAACGC",
+   "sense_5to3": "TGGATCAATACCGAACGC",
+   "template_3to5": "ACCTAGTTATGGCTTGCG",
+   "anticodons_5to3": [
+    "CCA",
+    "GAU",
+    "AUU",
+    "GGU",
+    "UUC",
+    "GCG"
+   ],
+   "any_stop_triplet": false
+  },
+  "SANTA": {
+   "mrna": "AGUGCAAACACUGCU",
+   "sense_5to3": "AGTGCAAACACTGCT",
+   "template_3to5": "TCACGTTTGTGACGA",
+   "anticodons_5to3": [
+    "ACU",
+    "UGC",
+    "GUU",
+    "AGU",
+    "AGC"
+   ],
+   "any_stop_triplet": false
+  },
+  "MAGIC": {
+   "mrna": "AUGGCGGGUAUAUGC",
+   "sense_5to3": "ATGGCGGGTATATGC",
+   "template_3to5": "TACCGCCCATATACG",
+   "anticodons_5to3": [
+    "CAU",
+    "CGC",
+    "ACC",
+    "UAU",
+    "GCA"
+   ],
+   "any_stop_triplet": false
+  },
+  "GIFT": {
+   "mrna": "GGUAUUUUCACA",
+   "sense_5to3": "GGTATTTTCACA",
+   "template_3to5": "CCATAAAAGTGT",
+   "anticodons_5to3": [
+    "ACC",
+    "AAU",
+    "GAA",
+    "UGU"
+   ],
+   "any_stop_triplet": false
+  },
+  "WISH": {
+   "mrna": "UGGAUAUCUCAC",
+   "sense_5to3": "TGGATATCTCAC",
+   "template_3to5": "ACCTATAGAGTG",
+   "anticodons_5to3": [
+    "CCA",
+    "UAU",
+    "AGA",
+    "GUG"
+   ],
+   "any_stop_triplet": false
+  },
+  "TREE": {
+   "mrna": "ACGCGGGAAGAA",
+   "sense_5to3": "ACGCGGGAAGAA",
+   "template_3to5": "TGCGCCCTTCTT",
+   "anticodons_5to3": [
+    "CGU",
+    "CCG",
+    "UUC",
+    "UUC"
+   ],
+   "any_stop_triplet": false
+  },
+  "PEACE": {
+   "mrna": "CCAGAAGCGUGCGAA",
+   "sense_5to3": "CCAGAAGCGTGCGAA",
+   "template_3to5": "GGTCTTCGCACGCTT",
+   "anticodons_5to3": [
+    "UGG",
+    "UUC",
+    "CGC",
+    "GCA",
+    "UUC"
+   ],
+   "any_stop_triplet": false
+  },
+  "MIRACLE": {
+   "mrna": "AUGAUUCGUGCUUGUUUAGAA",
+   "sense_5to3": "ATGATTCGTGCTTGTTTAGAA",
+   "template_3to5": "TACTAAGCACGAACAAATCTT",
+   "anticodons_5to3": [
+    "CAU",
+    "AAU",
+    "ACG",
+    "AGC",
+    "ACA",
+    "UAA",
+    "UUC"
+   ],
+   "any_stop_triplet": true
+  }
+ },
+ "words": {
+  "MERRYCHRISTMAS": {
+   "len": 14,
+   "ok": true,
+   "starts_with_M": true,
+   "decoded": [
+    "Мет",
+    "Глу",
+    "Арг",
+    "Арг",
+    "Тир",
+    "Цис",
+    "Гис",
+    "Арг",
+    "Иле",
+    "Сер",
+    "Тре",
+    "Мет",
+    "Ала",
+    "Сер"
+   ]
+  },
+  "HAPPYNEWYEAR": {
+   "len": 12,
+   "ok": true,
+   "starts_with_M": false,
+   "decoded": [
+    "Гис",
+    "Ала",
+    "Про",
+    "Про",
+    "Тир",
+    "Асн",
+    "Глу",
+    "Трп",
+    "Тир",
+    "Глу",
+    "Ала",
+    "Арг"
+   ]
+  },
+  "CHRISTMAS": {
+   "len": 9,
+   "ok": true,
+   "starts_with_M": false,
+   "decoded": [
+    "Цис",
+    "Гис",
+    "Арг",
+    "Иле",
+    "Сер",
+    "Тре",
+    "Мет",
+    "Ала",
+    "Сер"
+   ]
+  },
+  "MAGIC": {
+   "len": 5,
+   "ok": true,
+   "starts_with_M": true,
+   "decoded": [
+    "Мет",
+    "Ала",
+    "Гли",
+    "Иле",
+    "Цис"
+   ]
+  },
+  "MIRACLE": {
+   "len": 7,
+   "ok": true,
+   "starts_with_M": true,
+   "decoded": [
+    "Мет",
+    "Иле",
+    "Арг",
+    "Ала",
+    "Цис",
+    "Лей",
+    "Глу"
+   ]
+  },
+  "SANTA": {
+   "len": 5,
+   "ok": true,
+   "starts_with_M": false,
+   "decoded": [
+    "Сер",
+    "Ала",
+    "Асн",
+    "Тре",
+    "Ала"
+   ]
+  },
+  "GIFT": {
+   "len": 4,
+   "ok": true,
+   "starts_with_M": false,
+   "decoded": [
+    "Гли",
+    "Иле",
+    "Фен",
+    "Тре"
+   ]
+  },
+  "WISH": {
+   "len": 4,
+   "ok": true,
+   "starts_with_M": false,
+   "decoded": [
+    "Трп",
+    "Иле",
+    "Сер",
+    "Гис"
+   ]
+  },
+  "TREE": {
+   "len": 4,
+   "ok": true,
+   "starts_with_M": false,
+   "decoded": [
+    "Тре",
+    "Арг",
+    "Глу",
+    "Глу"
+   ]
+  },
+  "PEACE": {
+   "len": 5,
+   "ok": true,
+   "starts_with_M": false,
+   "decoded": [
+    "Про",
+    "Глу",
+    "Ала",
+    "Цис",
+    "Глу"
+   ]
+  },
+  "WINTER": {
+   "len": 6,
+   "ok": true,
+   "starts_with_M": false,
+   "decoded": [
+    "Трп",
+    "Иле",
+    "Асн",
+    "Тре",
+    "Глу",
+    "Арг"
+   ]
+  },
+  "NEWYEAR": {
+   "len": 7,
+   "ok": true,
+   "starts_with_M": false,
+   "decoded": [
+    "Асн",
+    "Глу",
+    "Трп",
+    "Тир",
+    "Глу",
+    "Ала",
+    "Арг"
+   ]
+  },
+  "MERRY": {
+   "len": 5,
+   "ok": true,
+   "starts_with_M": true,
+   "decoded": [
+    "Мет",
+    "Глу",
+    "Арг",
+    "Арг",
+    "Тир"
+   ]
+  },
+  "SNOW": {
+   "len": 4,
+   "ok": false,
+   "bad": [
+    "O"
+   ]
+  },
+  "JOY": {
+   "len": 3,
+   "ok": false,
+   "bad": [
+    "J",
+    "O"
+   ]
+  }
+ },
+ "catalog": {
+  "orf": [
+   {
+    "phrase": "MAKE A WISH",
+    "letters": "MAKEAWISH",
+    "len": 9,
+    "internal_M_positions_1based": [],
+    "other_orfs_from_internal_AUG": [],
+    "mrna": "GCCAAAUGGCAAAAGAAGCCUGGAUAUCGCAUUAGUGGGG",
+    "five_utr": "GCCAA",
+    "coding": "AUGGCAAAAGAAGCCUGGAUAUCGCAU",
+    "stop": "UAG",
+    "three_utr": "UGGGG",
+    "aug_positions_0based": [
+     5
+    ],
+    "offframe_stop_triplets": [],
+    "offframe_aug_positions_0based": [],
+    "relaxed_stop_rule": false,
+    "sense_5to3": "GCCAAATGGCAAAAGAAGCCTGGATATCGCATTAGTGGGG",
+    "template_3to5": "CGGTTTACCGTTTTCTTCGGACCTATAGCGTAATCACCCC",
+    "anticodons_5to3": [
+     "CAU",
+     "UGC",
+     "UUU",
+     "UUC",
+     "GGC",
+     "CCA",
+     "UAU",
+     "CGA",
+     "AUG"
+    ]
+   },
+   {
+    "phrase": "MIRACLE TIME",
+    "letters": "MIRACLETIME",
+    "len": 11,
+    "internal_M_positions_1based": [
+     10
+    ],
+    "other_orfs_from_internal_AUG": [
+     "ME"
+    ],
+    "mrna": "GAGAAUGAUUCGCGCCUGUCUGGAAACGAUUAUGGAGUGACAU",
+    "five_utr": "GAGA",
+    "coding": "AUGAUUCGCGCCUGUCUGGAAACGAUUAUGGAG",
+    "stop": "UGA",
+    "three_utr": "CAU",
+    "aug_positions_0based": [
+     4,
+     31
+    ],
+    "offframe_stop_triplets": [
+     5
+    ],
+    "offframe_aug_positions_0based": [],
+    "relaxed_stop_rule": true,
+    "sense_5to3": "GAGAATGATTCGCGCCTGTCTGGAAACGATTATGGAGTGACAT",
+    "template_3to5": "CTCTTACTAAGCGCGGACAGACCTTTGCTAATACCTCACTGTA",
+    "anticodons_5to3": [
+     "CAU",
+     "AAU",
+     "GCG",
+     "GGC",
+     "ACA",
+     "CAG",
+     "UUC",
+     "CGU",
+     "AAU",
+     "CAU",
+     "CUC"
+    ]
+   },
+   {
+    "phrase": "MAGIC WINTER",
+    "letters": "MAGICWINTER",
+    "len": 11,
+    "internal_M_positions_1based": [],
+    "other_orfs_from_internal_AUG": [],
+    "mrna": "CUUAUGGCCGGUAUUUGCUGGAUCAACACGGAGAGAUAGGAUAU",
+    "five_utr": "CUU",
+    "coding": "AUGGCCGGUAUUUGCUGGAUCAACACGGAGAGA",
+    "stop": "UAG",
+    "three_utr": "GAUAU",
+    "aug_positions_0based": [
+     3
+    ],
+    "offframe_stop_triplets": [],
+    "offframe_aug_positions_0based": [],
+    "relaxed_stop_rule": false,
+    "sense_5to3": "CTTATGGCCGGTATTTGCTGGATCAACACGGAGAGATAGGATAT",
+    "template_3to5": "GAATACCGGCCATAAACGACCTAGTTGTGCCTCTCTATCCTATA",
+    "anticodons_5to3": [
+     "CAU",
+     "GGC",
+     "ACC",
+     "AAU",
+     "GCA",
+     "CCA",
+     "GAU",
+     "GUU",
+     "CGU",
+     "CUC",
+     "UCU"
+    ]
+   },
+   {
+    "phrase": "MAGIC NEW YEAR",
+    "letters": "MAGICNEWYEAR",
+    "len": 12,
+    "internal_M_positions_1based": [],
+    "other_orfs_from_internal_AUG": [],
+    "mrna": "CCAAUAUGGCUGGGAUCUGCAACGAGUGGUACGAAGCUCGAUAGUUAC",
+    "five_utr": "CCAAU",
+    "coding": "AUGGCUGGGAUCUGCAACGAGUGGUACGAAGCUCGA",
+    "stop": "UAG",
+    "three_utr": "UUAC",
+    "aug_positions_0based": [
+     5
+    ],
+    "offframe_stop_triplets": [],
+    "offframe_aug_positions_0based": [],
+    "relaxed_stop_rule": false,
+    "sense_5to3": "CCAATATGGCTGGGATCTGCAACGAGTGGTACGAAGCTCGATAGTTAC",
+    "template_3to5": "GGTTATACCGACCCTAGACGTTGCTCACCATGCTTCGAGCTATCAATG",
+    "anticodons_5to3": [
+     "CAU",
+     "AGC",
+     "CCC",
+     "GAU",
+     "GCA",
+     "GUU",
+     "CUC",
+     "CCA",
+     "GUA",
+     "UUC",
+     "AGC",
+     "UCG"
+    ]
+   },
+   {
+    "phrase": "MAGIC CHRISTMAS",
+    "letters": "MAGICCHRISTMAS",
+    "len": 14,
+    "internal_M_positions_1based": [
+     12
+    ],
+    "other_orfs_from_internal_AUG": [
+     "MAS"
+    ],
+    "mrna": "CACUAUGGCAGGCAUUUGCUGCCAUCGUAUAUCGACUAUGGCGAGUUAGCAA",
+    "five_utr": "CACU",
+    "coding": "AUGGCAGGCAUUUGCUGCCAUCGUAUAUCGACUAUGGCGAGU",
+    "stop": "UAG",
+    "three_utr": "CAA",
+    "aug_positions_0based": [
+     4,
+     37
+    ],
+    "offframe_stop_triplets": [],
+    "offframe_aug_positions_0based": [],
+    "relaxed_stop_rule": false,
+    "sense_5to3": "CACTATGGCAGGCATTTGCTGCCATCGTATATCGACTATGGCGAGTTAGCAA",
+    "template_3to5": "GTGATACCGTCCGTAAACGACGGTAGCATATAGCTGATACCGCTCAATCGTT",
+    "anticodons_5to3": [
+     "CAU",
+     "UGC",
+     "GCC",
+     "AAU",
+     "GCA",
+     "GCA",
+     "AUG",
+     "ACG",
+     "UAU",
+     "CGA",
+     "AGU",
+     "CAU",
+     "CGC",
+     "ACU"
+    ]
+   },
+   {
+    "phrase": "MERRY NEW YEAR",
+    "letters": "MERRYNEWYEAR",
+    "len": 12,
+    "internal_M_positions_1based": [],
+    "other_orfs_from_internal_AUG": [],
+    "mrna": "AUCAUGGAGAGACGUUACAACGAGUGGUACGAGGCUCGGUAGUUACAGC",
+    "five_utr": "AUC",
+    "coding": "AUGGAGAGACGUUACAACGAGUGGUACGAGGCUCGG",
+    "stop": "UAG",
+    "three_utr": "UUACAGC",
+    "aug_positions_0based": [
+     3
+    ],
+    "offframe_stop_triplets": [],
+    "offframe_aug_positions_0based": [],
+    "relaxed_stop_rule": false,
+    "sense_5to3": "ATCATGGAGAGACGTTACAACGAGTGGTACGAGGCTCGGTAGTTACAGC",
+    "template_3to5": "TAGTACCTCTCTGCAATGTTGCTCACCATGCTCCGAGCCATCAATGTCG",
+    "anticodons_5to3": [
+     "CAU",
+     "CUC",
+     "UCU",
+     "ACG",
+     "GUA",
+     "GUU",
+     "CUC",
+     "CCA",
+     "GUA",
+     "CUC",
+     "AGC",
+     "CCG"
+    ]
+   },
+   {
+    "phrase": "MERRY WINTER",
+    "letters": "MERRYWINTER",
+    "len": 11,
+    "internal_M_positions_1based": [],
+    "other_orfs_from_internal_AUG": [],
+    "mrna": "GGAAUGGAGAGGCGGUACUGGAUCAAUACCGAGAGAUAAACAU",
+    "five_utr": "GGA",
+    "coding": "AUGGAGAGGCGGUACUGGAUCAAUACCGAGAGA",
+    "stop": "UAA",
+    "three_utr": "ACAU",
+    "aug_positions_0based": [
+     3
+    ],
+    "offframe_stop_triplets": [],
+    "offframe_aug_positions_0based": [],
+    "relaxed_stop_rule": false,
+    "sense_5to3": "GGAATGGAGAGGCGGTACTGGATCAATACCGAGAGATAAACAT",
+    "template_3to5": "CCTTACCTCTCCGCCATGACCTAGTTATGGCTCTCTATTTGTA",
+    "anticodons_5to3": [
+     "CAU",
+     "CUC",
+     "CCU",
+     "CCG",
+     "GUA",
+     "CCA",
+     "GAU",
+     "AUU",
+     "GGU",
+     "CUC",
+     "UCU"
+    ]
+   }
+  ],
+  "fragment": [
+   {
+    "phrase": "WARM WISHES",
+    "letters": "WARMWISHES",
+    "len": 10,
+    "internal_M_positions_1based": [
+     4
+    ],
+    "mrna": "UGGGCGCGCAUGUGGAUAUCCCACGAAUCC",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TGGGCGCGCATGTGGATATCCCACGAATCC",
+    "template_3to5": "ACCCGCGCGTACACCTATAGGGTGCTTAGG",
+    "anticodons_5to3": [
+     "CCA",
+     "CGC",
+     "GCG",
+     "CAU",
+     "CCA",
+     "UAU",
+     "GGA",
+     "GUG",
+     "UUC",
+     "GGA"
+    ]
+   },
+   {
+    "phrase": "WINTER WISHES",
+    "letters": "WINTERWISHES",
+    "len": 12,
+    "internal_M_positions_1based": [],
+    "mrna": "UGGAUCAACACCGAACGAUGGAUAUCACACGAGAGC",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TGGATCAACACCGAACGATGGATATCACACGAGAGC",
+    "template_3to5": "ACCTAGTTGTGGCTTGCTACCTATAGTGTGCTCTCG",
+    "anticodons_5to3": [
+     "CCA",
+     "GAU",
+     "GUU",
+     "GGU",
+     "UUC",
+     "UCG",
+     "CCA",
+     "UAU",
+     "UGA",
+     "GUG",
+     "CUC",
+     "GCU"
+    ]
+   },
+   {
+    "phrase": "DEAR SANTA",
+    "letters": "DEARSANTA",
+    "len": 9,
+    "internal_M_positions_1based": [],
+    "mrna": "GACGAAGCGAGGAGCGCGAAUACUGCG",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "GACGAAGCGAGGAGCGCGAATACTGCG",
+    "template_3to5": "CTGCTTCGCTCCTCGCGCTTATGACGC",
+    "anticodons_5to3": [
+     "GUC",
+     "UUC",
+     "CGC",
+     "CCU",
+     "GCU",
+     "CGC",
+     "AUU",
+     "AGU",
+     "CGC"
+    ]
+   },
+   {
+    "phrase": "SANTA IS HERE",
+    "letters": "SANTAISHERE",
+    "len": 11,
+    "internal_M_positions_1based": [],
+    "mrna": "AGCGCGAACACAGCAAUAUCACACGAACGGGAA",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "AGCGCGAACACAGCAATATCACACGAACGGGAA",
+    "template_3to5": "TCGCGCTTGTGTCGTTATAGTGTGCTTGCCCTT",
+    "anticodons_5to3": [
+     "GCU",
+     "CGC",
+     "GUU",
+     "UGU",
+     "UGC",
+     "UAU",
+     "UGA",
+     "GUG",
+     "UUC",
+     "CCG",
+     "UUC"
+    ]
+   },
+   {
+    "phrase": "NEW YEAR EVE",
+    "letters": "NEWYEAREVE",
+    "len": 10,
+    "internal_M_positions_1based": [],
+    "mrna": "AACGAAUGGUACGAAGCACGCGAGGUGGAA",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "AACGAATGGTACGAAGCACGCGAGGTGGAA",
+    "template_3to5": "TTGCTTACCATGCTTCGTGCGCTCCACCTT",
+    "anticodons_5to3": [
+     "GUU",
+     "UUC",
+     "CCA",
+     "GUA",
+     "UUC",
+     "UGC",
+     "GCG",
+     "CUC",
+     "CAC",
+     "UUC"
+    ]
+   },
+   {
+    "phrase": "NEW YEAR TREE",
+    "letters": "NEWYEARTREE",
+    "len": 11,
+    "internal_M_positions_1based": [],
+    "mrna": "AACGAGUGGUACGAGGCGCGAACCCGCGAAGAG",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "AACGAGTGGTACGAGGCGCGAACCCGCGAAGAG",
+    "template_3to5": "TTGCTCACCATGCTCCGCGCTTGGGCGCTTCTC",
+    "anticodons_5to3": [
+     "GUU",
+     "CUC",
+     "CCA",
+     "GUA",
+     "CUC",
+     "CGC",
+     "UCG",
+     "GGU",
+     "GCG",
+     "UUC",
+     "CUC"
+    ]
+   },
+   {
+    "phrase": "NEW YEAR MAGIC",
+    "letters": "NEWYEARMAGIC",
+    "len": 12,
+    "internal_M_positions_1based": [
+     8
+    ],
+    "mrna": "AACGAGUGGUACGAGGCAAGAAUGGCAGGUAUUUGU",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "AACGAGTGGTACGAGGCAAGAATGGCAGGTATTTGT",
+    "template_3to5": "TTGCTCACCATGCTCCGTTCTTACCGTCCATAAACA",
+    "anticodons_5to3": [
+     "GUU",
+     "CUC",
+     "CCA",
+     "GUA",
+     "CUC",
+     "UGC",
+     "UCU",
+     "CAU",
+     "UGC",
+     "ACC",
+     "AAU",
+     "ACA"
+    ]
+   },
+   {
+    "phrase": "NEW YEAR WISH",
+    "letters": "NEWYEARWISH",
+    "len": 11,
+    "internal_M_positions_1based": [],
+    "mrna": "AACGAGUGGUACGAGGCACGCUGGAUAUCGCAC",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "AACGAGTGGTACGAGGCACGCTGGATATCGCAC",
+    "template_3to5": "TTGCTCACCATGCTCCGTGCGACCTATAGCGTG",
+    "anticodons_5to3": [
+     "GUU",
+     "CUC",
+     "CCA",
+     "GUA",
+     "CUC",
+     "UGC",
+     "GCG",
+     "CCA",
+     "UAU",
+     "CGA",
+     "GUG"
+    ]
+   },
+   {
+    "phrase": "CHRISTMAS EVE",
+    "letters": "CHRISTMASEVE",
+    "len": 12,
+    "internal_M_positions_1based": [
+     7
+    ],
+    "mrna": "UGCCACCGAAUAUCAACAAUGGCCUCCGAGGUCGAA",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TGCCACCGAATATCAACAATGGCCTCCGAGGTCGAA",
+    "template_3to5": "ACGGTGGCTTATAGTTGTTACCGGAGGCTCCAGCTT",
+    "anticodons_5to3": [
+     "GCA",
+     "GUG",
+     "UCG",
+     "UAU",
+     "UGA",
+     "UGU",
+     "CAU",
+     "GGC",
+     "GGA",
+     "CUC",
+     "GAC",
+     "UUC"
+    ]
+   },
+   {
+    "phrase": "CHRISTMAS TREE",
+    "letters": "CHRISTMASTREE",
+    "len": 13,
+    "internal_M_positions_1based": [
+     7
+    ],
+    "mrna": "UGCCAUCGCAUAUCAACUAUGGCGUCCACGAGGGAAGAG",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TGCCATCGCATATCAACTATGGCGTCCACGAGGGAAGAG",
+    "template_3to5": "ACGGTAGCGTATAGTTGATACCGCAGGTGCTCCCTTCTC",
+    "anticodons_5to3": [
+     "GCA",
+     "AUG",
+     "GCG",
+     "UAU",
+     "UGA",
+     "AGU",
+     "CAU",
+     "CGC",
+     "GGA",
+     "CGU",
+     "CCU",
+     "UUC",
+     "CUC"
+    ]
+   },
+   {
+    "phrase": "CHRISTMAS STAR",
+    "letters": "CHRISTMASSTAR",
+    "len": 13,
+    "internal_M_positions_1based": [
+     7
+    ],
+    "mrna": "UGUCACAGAAUUUCUACUAUGGCAUCAUCGACCGCGCGG",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TGTCACAGAATTTCTACTATGGCATCATCGACCGCGCGG",
+    "template_3to5": "ACAGTGTCTTAAAGATGATACCGTAGTAGCTGGCGCGCC",
+    "anticodons_5to3": [
+     "ACA",
+     "GUG",
+     "UCU",
+     "AAU",
+     "AGA",
+     "AGU",
+     "CAU",
+     "UGC",
+     "UGA",
+     "CGA",
+     "GGU",
+     "CGC",
+     "CCG"
+    ]
+   },
+   {
+    "phrase": "WINTER MAGIC",
+    "letters": "WINTERMAGIC",
+    "len": 11,
+    "internal_M_positions_1based": [
+     7
+    ],
+    "mrna": "UGGAUCAAUACCGAGAGGAUGGCUGGAAUAUGU",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TGGATCAATACCGAGAGGATGGCTGGAATATGT",
+    "template_3to5": "ACCTAGTTATGGCTCTCCTACCGACCTTATACA",
+    "anticodons_5to3": [
+     "CCA",
+     "GAU",
+     "AUU",
+     "GGU",
+     "CUC",
+     "CCU",
+     "CAU",
+     "AGC",
+     "UCC",
+     "UAU",
+     "ACA"
+    ]
+   },
+   {
+    "phrase": "WINTER MIRACLE",
+    "letters": "WINTERMIRACLE",
+    "len": 13,
+    "internal_M_positions_1based": [
+     7
+    ],
+    "mrna": "UGGAUUAAUACGGAACGAAUGAUUCGAGCCUGCCUUGAG",
+    "offframe_stop_triplet": true,
+    "sense_5to3": "TGGATTAATACGGAACGAATGATTCGAGCCTGCCTTGAG",
+    "template_3to5": "ACCTAATTATGCCTTGCTTACTAAGCTCGGACGGAACTC",
+    "anticodons_5to3": [
+     "CCA",
+     "AAU",
+     "AUU",
+     "CGU",
+     "UUC",
+     "UCG",
+     "CAU",
+     "AAU",
+     "UCG",
+     "GGC",
+     "GCA",
+     "AAG",
+     "CUC"
+    ]
+   },
+   {
+    "phrase": "WINTER FAIRYTALE",
+    "letters": "WINTERFAIRYTALE",
+    "len": 15,
+    "internal_M_positions_1based": [],
+    "mrna": "UGGAUCAAUACGGAACGGUUCGCGAUCAGGUACACGGCCUUGGAA",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TGGATCAATACGGAACGGTTCGCGATCAGGTACACGGCCTTGGAA",
+    "template_3to5": "ACCTAGTTATGCCTTGCCAAGCGCTAGTCCATGTGCCGGAACCTT",
+    "anticodons_5to3": [
+     "CCA",
+     "GAU",
+     "AUU",
+     "CGU",
+     "UUC",
+     "CCG",
+     "GAA",
+     "CGC",
+     "GAU",
+     "CCU",
+     "GUA",
+     "CGU",
+     "GGC",
+     "CAA",
+     "UUC"
+    ]
+   },
+   {
+    "phrase": "SILENT NIGHT",
+    "letters": "SILENTNIGHT",
+    "len": 11,
+    "internal_M_positions_1based": [],
+    "mrna": "UCUAUUCUGGAGAACACCAAUAUUGGUCAUACC",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TCTATTCTGGAGAACACCAATATTGGTCATACC",
+    "template_3to5": "AGATAAGACCTCTTGTGGTTATAACCAGTATGG",
+    "anticodons_5to3": [
+     "AGA",
+     "AAU",
+     "CAG",
+     "CUC",
+     "GUU",
+     "GGU",
+     "AUU",
+     "AAU",
+     "ACC",
+     "AUG",
+     "GGU"
+    ]
+   },
+   {
+    "phrase": "STARRY NIGHT",
+    "letters": "STARRYNIGHT",
+    "len": 11,
+    "internal_M_positions_1based": [],
+    "mrna": "AGCACUGCGCGUCGCUACAAUAUCGGGCAUACC",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "AGCACTGCGCGTCGCTACAATATCGGGCATACC",
+    "template_3to5": "TCGTGACGCGCAGCGATGTTATAGCCCGTATGG",
+    "anticodons_5to3": [
+     "GCU",
+     "AGU",
+     "CGC",
+     "ACG",
+     "GCG",
+     "GUA",
+     "AUU",
+     "GAU",
+     "CCC",
+     "AUG",
+     "GGU"
+    ]
+   },
+   {
+    "phrase": "SHINING STAR",
+    "letters": "SHININGSTAR",
+    "len": 11,
+    "internal_M_positions_1based": [],
+    "mrna": "UCUCAUAUCAACAUCAACGGAUCCACUGCGCGU",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TCTCATATCAACATCAACGGATCCACTGCGCGT",
+    "template_3to5": "AGAGTATAGTTGTAGTTGCCTAGGTGACGCGCA",
+    "anticodons_5to3": [
+     "AGA",
+     "AUG",
+     "GAU",
+     "GUU",
+     "GAU",
+     "GUU",
+     "UCC",
+     "GGA",
+     "AGU",
+     "CGC",
+     "ACG"
+    ]
+   },
+   {
+    "phrase": "SWEET NEW YEAR",
+    "letters": "SWEETNEWYEAR",
+    "len": 12,
+    "internal_M_positions_1based": [],
+    "mrna": "UCUUGGGAAGAGACGAACGAGUGGUACGAAGCUCGA",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TCTTGGGAAGAGACGAACGAGTGGTACGAAGCTCGA",
+    "template_3to5": "AGAACCCTTCTCTGCTTGCTCACCATGCTTCGAGCT",
+    "anticodons_5to3": [
+     "AGA",
+     "CCA",
+     "UUC",
+     "CUC",
+     "CGU",
+     "GUU",
+     "CUC",
+     "CCA",
+     "GUA",
+     "UUC",
+     "AGC",
+     "UCG"
+    ]
+   },
+   {
+    "phrase": "FESTIVE SPIRIT",
+    "letters": "FESTIVESPIRIT",
+    "len": 13,
+    "internal_M_positions_1based": [],
+    "mrna": "UUCGAGAGCACCAUUGUCGAGAGCCCGAUUCGAAUUACC",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TTCGAGAGCACCATTGTCGAGAGCCCGATTCGAATTACC",
+    "template_3to5": "AAGCTCTCGTGGTAACAGCTCTCGGGCTAAGCTTAATGG",
+    "anticodons_5to3": [
+     "GAA",
+     "CUC",
+     "GCU",
+     "GGU",
+     "AAU",
+     "GAC",
+     "CUC",
+     "GCU",
+     "CGG",
+     "AAU",
+     "UCG",
+     "AAU",
+     "GGU"
+    ]
+   },
+   {
+    "phrase": "CHEERS",
+    "letters": "CHEERS",
+    "len": 6,
+    "internal_M_positions_1based": [],
+    "mrna": "UGCCACGAGGAACGAUCG",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TGCCACGAGGAACGATCG",
+    "template_3to5": "ACGGTGCTCCTTGCTAGC",
+    "anticodons_5to3": [
+     "GCA",
+     "GUG",
+     "CUC",
+     "UUC",
+     "UCG",
+     "CGA"
+    ]
+   }
+  ],
+  "ru": [
+   {
+    "phrase": "SNEG",
+    "letters": "SNEG",
+    "len": 4,
+    "internal_M_positions_1based": [],
+    "mrna": "UCAAACGAAGGA",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TCAAACGAAGGA",
+    "template_3to5": "AGTTTGCTTCCT",
+    "anticodons_5to3": [
+     "UGA",
+     "GUU",
+     "UUC",
+     "UCC"
+    ]
+   },
+   {
+    "phrase": "ELKA",
+    "letters": "ELKA",
+    "len": 4,
+    "internal_M_positions_1based": [],
+    "mrna": "GAACUCAAAGCC",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "GAACTCAAAGCC",
+    "template_3to5": "CTTGAGTTTCGG",
+    "anticodons_5to3": [
+     "UUC",
+     "GAG",
+     "UUU",
+     "GGC"
+    ]
+   },
+   {
+    "phrase": "SCHASTYA",
+    "letters": "SCHASTYA",
+    "len": 8,
+    "internal_M_positions_1based": [],
+    "mrna": "UCCUGCCAUGCCUCUACAUAUGCU",
+    "offframe_stop_triplet": false,
+    "sense_5to3": "TCCTGCCATGCCTCTACATATGCT",
+    "template_3to5": "AGGACGGTACGGAGATGTATACGA",
+    "anticodons_5to3": [
+     "GGA",
+     "GCA",
+     "AUG",
+     "GGC",
+     "AGA",
+     "UGU",
+     "AUA",
+     "AGC"
+    ]
+   }
+  ],
+  "forbidden": [
+   {
+    "phrase": "SNOW",
+    "bad_letters": [
+     "O"
+    ]
+   },
+   {
+    "phrase": "JOY",
+    "bad_letters": [
+     "J",
+     "O"
+    ]
+   },
+   {
+    "phrase": "HAPPY HOLIDAYS",
+    "bad_letters": [
+     "O"
+    ]
+   },
+   {
+    "phrase": "SANTA CLAUS",
+    "bad_letters": [
+     "U"
+    ]
+   },
+   {
+    "phrase": "S NOVYM GODOM",
+    "bad_letters": [
+     "O"
+    ]
+   }
+  ]
+ },
+ "codon_counts": {
+  "F": 2,
+  "L": 6,
+  "I": 3,
+  "M": 1,
+  "V": 4,
+  "S": 6,
+  "P": 4,
+  "T": 4,
+  "A": 4,
+  "Y": 2,
+  "H": 2,
+  "Q": 2,
+  "N": 2,
+  "K": 2,
+  "D": 2,
+  "E": 2,
+  "C": 2,
+  "W": 1,
+  "R": 6,
+  "G": 4,
+  "*": 3
+ },
+ "errors": []
+}
