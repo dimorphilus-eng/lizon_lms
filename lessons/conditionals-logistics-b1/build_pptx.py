@@ -104,7 +104,8 @@ def card(slide, x, y, w, h, title, lines, accent=BLUE, fill=LIGHT, size=18, bull
 
 
 def table(slide, x, y, w, rows, col_w, size=15, header_fill=NAVY, row_h=0.45, first_col_bold=True,
-          col_colors=None):
+          col_colors=None, italic_cols=None):
+    italic_cols = italic_cols or set()
     shape = slide.shapes.add_table(len(rows), len(rows[0]), x, y, w, Inches(row_h * len(rows)))
     tbl = shape.table
     for j, cw in enumerate(col_w):
@@ -128,7 +129,9 @@ def table(slide, x, y, w, rows, col_w, size=15, header_fill=NAVY, row_h=0.45, fi
             bold = i == 0 or (j == 0 and first_col_bold)
             if i > 0 and j == 0 and col_colors:
                 color = col_colors.get(val, NAVY)
-            add_runs(p, val, size, color, bold=bold)
+            if i > 0 and j in italic_cols:
+                color = BLUE
+            add_runs(p, val, size, color, bold=bold, italic=i > 0 and j in italic_cols)
     return tbl
 
 
@@ -239,12 +242,15 @@ for idx, (vocab, title, stage) in enumerate([
     (C.VOCAB_2, "Vocabulary 2: documents & problems", "Stage 2 · 3 min"),
 ]):
     s = slide_base(title, stage, "Vocabulary")
-    table(s, Inches(0.5), Inches(1.4), Inches(12.3), [("Word / phrase", "Meaning")] + list(vocab),
-          [4.4, 7.9], size=17, row_h=0.5)
+    table(s, Inches(0.5), Inches(1.4), Inches(12.3),
+          [("Word / phrase", "Russian", "Meaning")] + list(vocab),
+          [3.5, 3.1, 5.7], size=16, row_h=0.5, italic_cols={1})
     if idx == 0:
         notes(s, """
 3 мин (0:04–0:07). Студенты читают слова вслух, преподаватель проверяет произношение: freight /freɪt/, consignment /kənˈsaɪnmənt/, haulier /ˈhɔːliə/, warehouse /ˈweəhaʊs/, inventory /ˈɪnvəntri/.
 Разница: carrier — тот, кто везёт (перевозчик); freight forwarder — экспедитор, организует перевозку, может не иметь своих машин.
+freight: «груз» (то, что везут) и «фрахт» (плата за перевозку / сам фрахтовый договор).
+Русский столбец — опора; на практике просите студентов использовать английские слова.
 Быстрый вопрос: "Who does your company use as a carrier?" / "What is the lead time for your products?"
 """)
     else:
@@ -277,7 +283,7 @@ clear goods through customs, place an order, meet a deadline, track a shipment, 
 
 s = slide_base("Collocations: answers", "Stage 2", "Vocabulary")
 pairs = dict(re.findall(r"(\d) ([a-h])", C.COLLOC_KEY))
-rows = [("Verb", "Noun", "Example")]
+rows = [("Verb", "Noun", "Russian", "Example")]
 examples = [
     "It took two days to clear the goods through customs.",
     "The client placed an order for 500 units.",
@@ -289,8 +295,10 @@ examples = [
     "The carrier issues the bill of lading.",
 ]
 for i, verb in enumerate(C.COLLOC_LEFT):
-    rows.append((verb, C.COLLOC_RIGHT["abcdefgh".index(pairs[str(i + 1)])], examples[i]))
-table(s, Inches(0.5), Inches(1.4), Inches(12.3), rows, [2.2, 3.6, 6.5], size=17, row_h=0.6)
+    noun = C.COLLOC_RIGHT["abcdefgh".index(pairs[str(i + 1)])]
+    rows.append((verb, noun, C.COLLOC_RU[verb], examples[i]))
+table(s, Inches(0.5), Inches(1.4), Inches(12.3), rows, [1.6, 2.4, 3.5, 4.8], size=15, row_h=0.6,
+      italic_cols={2})
 notes(s, "Покажите после проверки. Обратите внимание на предлог: clear goods THROUGH customs.")
 
 # 8. Reading -------------------------------------------------------------------------------------
@@ -449,17 +457,17 @@ s = slide_base("Test · Part B: Vocabulary — complete the sentences", "Stage 7
 rect(s, Inches(0.5), Inches(1.3), Inches(12.3), Inches(0.85), PALE_ORANGE, MSO_SHAPE.ROUNDED_RECTANGLE).adjustments[0] = 0.2
 text(s, Inches(0.7), Inches(1.3), Inches(11.9), Inches(0.85), "   ·   ".join(C.TEST_B_BOX), size=16,
      bold=True, color=NAVY, anchor=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER)
-text(s, Inches(0.5), Inches(2.3), Inches(12.3), Inches(4.7), [q for q, _ in C.TEST_B], size=17,
+text(s, Inches(0.5), Inches(2.3), Inches(12.3), Inches(4.7), [q for q, *_ in C.TEST_B], size=17,
      bullet="num", spacing=7)
 notes(s, "5 мин. Каждое слово используется один раз. Ключ: " + "; ".join(
-    f"{i + 1} {a}" for i, (_, a) in enumerate(C.TEST_B)))
+    f"{i + 1} {a} ({ru})" for i, (_, a, ru) in enumerate(C.TEST_B)))
 
 s = slide_base("Final test: answer key & scores", "Stage 7", "Final test")
 answer_box(s, Inches(0.5), Inches(1.35), Inches(3.7), Inches(5.5),
            [f"{i + 1}.  {'abc'[a]})  {opts[a]}" for i, (_, opts, a) in enumerate(C.TEST_A)],
            size=16, title="Part A")
 answer_box(s, Inches(4.4), Inches(1.35), Inches(4.3), Inches(5.5),
-           [f"{i + 1}.  {a}" for i, (_, a) in enumerate(C.TEST_B)], size=16, title="Part B")
+           [f"{i + 1}.  {a} — {ru}" for i, (_, a, ru) in enumerate(C.TEST_B)], size=15, title="Part B")
 table(s, Inches(8.9), Inches(1.35), Inches(3.95), [("Score", "Result")] + C.SCALE, [1.0, 2.95],
       size=14, row_h=0.9)
 notes(s, "Взаимопроверка в парах (обмен листами) или самопроверка. 1 балл за каждый правильный ответ, максимум 20.")

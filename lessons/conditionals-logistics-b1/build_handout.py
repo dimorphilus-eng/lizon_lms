@@ -54,12 +54,14 @@ heading(f"{C.TITLE} {C.SUBTITLE}", size=18)
 name_line()
 
 heading("Vocabulary")
-t = doc.add_table(rows=1, cols=2)
+t = doc.add_table(rows=1, cols=3)
 t.style = "Light Grid Accent 1"
-t.rows[0].cells[0].text, t.rows[0].cells[1].text = "Word / phrase", "Meaning"
-for w, m in C.VOCAB_1 + C.VOCAB_2:
+t.rows[0].cells[0].text = "Word / phrase"
+t.rows[0].cells[1].text = "Russian"
+t.rows[0].cells[2].text = "Meaning"
+for w, ru, m in C.VOCAB_1 + C.VOCAB_2:
     row = t.add_row().cells
-    row[0].text, row[1].text = w, m
+    row[0].text, row[1].text, row[2].text = w, ru, m
 
 heading("Grammar summary")
 t = doc.add_table(rows=0, cols=5)
@@ -91,7 +93,7 @@ for i, (q, opts, _) in enumerate(C.TEST_A, 1):
     para("      " + "      ".join(f"{'abc'[j]}) {o}" for j, o in enumerate(opts)), space_after=6)
 heading("Part B. Vocabulary — complete the sentences. Use each word once (10 points)")
 para("**" + "  ·  ".join(C.TEST_B_BOX) + "**")
-numbered([q for q, _ in C.TEST_B])
+numbered([q for q, *_ in C.TEST_B])
 para("Score: ______ / 20", bold=True, size=13)
 
 page_break()

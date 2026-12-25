@@ -28,30 +28,31 @@ WARMUP = [
     "What would happen if all trucks in your country stopped for one week?",
 ]
 
+# (English, Russian equivalent, English meaning)
 VOCAB_1 = [
-    ("freight", "goods transported in bulk by truck, train, ship or plane"),
-    ("shipment / consignment", "a quantity of goods sent together"),
-    ("carrier", "a company that physically transports the goods"),
-    ("freight forwarder", "a company that organises transport for the shipper"),
-    ("haulier (BrE) / trucker (AmE)", "a road transport company"),
-    ("warehouse", "a large building where goods are stored"),
-    ("inventory / stock", "the goods a company keeps available"),
-    ("lead time", "the time between placing an order and receiving it"),
-    ("dispatch (v / n)", "to send goods to a customer"),
-    ("track (a shipment)", "to follow where the goods are"),
+    ("freight", "груз; фрахт", "goods transported in bulk by truck, train, ship or plane"),
+    ("shipment / consignment", "отправка / партия груза", "a quantity of goods sent together"),
+    ("carrier", "перевозчик", "a company that physically transports the goods"),
+    ("freight forwarder", "экспедитор", "a company that organises transport for the shipper"),
+    ("haulier (BrE) / trucker (AmE)", "автоперевозчик", "a road transport company"),
+    ("warehouse", "склад", "a large building where goods are stored"),
+    ("inventory / stock", "запасы / складской запас", "the goods a company keeps available"),
+    ("lead time", "срок поставки", "the time between placing an order and receiving it"),
+    ("dispatch (v / n)", "отгрузить / отгрузка", "to send goods to a customer"),
+    ("track (a shipment)", "отслеживать (груз)", "to follow where the goods are"),
 ]
 
 VOCAB_2 = [
-    ("bill of lading (B/L)", "a document from the carrier confirming it has received the goods"),
-    ("customs clearance", "official permission to import or export goods"),
-    ("Incoterms (EXW, FOB, DAP…)", "international rules: who pays and who takes the risk"),
-    ("supply chain", "the whole network from supplier to final customer"),
-    ("last-mile delivery", "the final step: delivery to the customer’s door"),
-    ("bottleneck", "a point where the flow of goods slows down"),
-    ("backlog", "orders or work waiting to be processed"),
-    ("surcharge", "an extra charge, e.g. a fuel surcharge"),
-    ("pallet", "a flat wooden base for stacking and moving goods"),
-    ("container / TEU", "a standard steel box; TEU = twenty-foot equivalent unit"),
+    ("bill of lading (B/L)", "коносамент", "carrier document confirming receipt of the goods"),
+    ("customs clearance", "таможенное оформление", "official permission to import or export goods"),
+    ("Incoterms (EXW, FOB, DAP…)", "Инкотермс", "international rules: who pays and who takes the risk"),
+    ("supply chain", "цепочка поставок", "the whole network from supplier to final customer"),
+    ("last-mile delivery", "доставка «последней мили»", "the final step: delivery to the customer’s door"),
+    ("bottleneck", "узкое место", "a point where the flow of goods slows down"),
+    ("backlog", "накопленные заказы", "orders or work waiting to be processed"),
+    ("surcharge", "надбавка, доплата", "an extra charge, e.g. a fuel surcharge"),
+    ("pallet", "паллета, поддон", "a flat wooden base for stacking and moving goods"),
+    ("container / TEU", "контейнер / ДФЭ", "a standard steel box; TEU = twenty-foot equivalent unit"),
 ]
 
 COLLOC_LEFT = ["clear", "place", "meet", "track", "negotiate", "reduce", "cause", "issue"]
@@ -60,6 +61,16 @@ COLLOC_RIGHT = [
     "a delay", "an order", "lead time", "a shipment",
 ]
 COLLOC_KEY = "1 c · 2 f · 3 a · 4 h · 5 b · 6 g · 7 e · 8 d"
+COLLOC_RU = {
+    "clear": "провести товар через таможню",
+    "place": "разместить заказ",
+    "meet": "уложиться в срок",
+    "track": "отслеживать груз",
+    "negotiate": "согласовать тарифы",
+    "reduce": "сократить срок поставки",
+    "cause": "вызвать задержку",
+    "issue": "выписать коносамент",
+}
 
 EMAIL = [
     "**Subject:** Re: Delayed consignment to Hamburg",
@@ -225,16 +236,16 @@ TEST_A = [
 TEST_B_BOX = ["carrier", "lead time", "surcharge", "backlog", "customs clearance",
               "warehouse", "bill of lading", "bottleneck", "consignment", "last-mile delivery"]
 TEST_B = [
-    ("The ______ is the document the shipping line issues when it receives the goods.", "bill of lading"),
-    ("Because of rising fuel prices, the airline added a 12% fuel ______.", "surcharge"),
-    ("The ______ for this product is six weeks, so order early.", "lead time"),
-    ("After the holidays we had a ______ of 300 unprocessed orders.", "backlog"),
-    ("Without the right documents, ______ can take several days.", "customs clearance"),
-    ("Narrow streets in the city centre make ______ slow and expensive.", "last-mile delivery"),
-    ("The ______ arrived in perfect condition: 40 pallets of electronics.", "consignment"),
-    ("The packing area is a ______: everything slows down there.", "bottleneck"),
-    ("We store spare parts in a ______ near the airport.", "warehouse"),
-    ("We chose DHL as our ______ for all express shipments.", "carrier"),
+    ("The ______ is the document the shipping line issues when it receives the goods.", "bill of lading", "коносамент"),
+    ("Because of rising fuel prices, the airline added a 12% fuel ______.", "surcharge", "надбавка"),
+    ("The ______ for this product is six weeks, so order early.", "lead time", "срок поставки"),
+    ("After the holidays we had a ______ of 300 unprocessed orders.", "backlog", "накопленные заказы"),
+    ("Without the right documents, ______ can take several days.", "customs clearance", "таможенное оформление"),
+    ("Narrow streets in the city centre make ______ slow and expensive.", "last-mile delivery", "доставка «последней мили»"),
+    ("The ______ arrived in perfect condition: 40 pallets of electronics.", "consignment", "партия груза"),
+    ("The packing area is a ______: everything slows down there.", "bottleneck", "узкое место"),
+    ("We store spare parts in a ______ near the airport.", "warehouse", "склад"),
+    ("We chose DHL as our ______ for all express shipments.", "carrier", "перевозчик"),
 ]
 
 SCALE = [
